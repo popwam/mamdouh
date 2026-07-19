@@ -1,0 +1,32 @@
+{
+  "name": "mamdouh-kemisha-software",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@11.18.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "prepare:standalone": "bash scripts/prepare-standalone.sh",
+    "start:standalone": "node .next/standalone/server.js",
+    "lint": "eslint ."
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "next": "16.2.10",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "26.1.1",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.2.10",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.3"
+  }
+}
